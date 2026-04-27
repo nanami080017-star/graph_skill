@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graph ALS Pruning"
+  short_description: "EDA graph workflow for ALS pruning implementation."
+  default_prompt: "Use $graph-als-pruning to analyze this ALS pruning task, identify prune targets, and produce implementation and validation guidance."
